@@ -1,0 +1,16 @@
+{
+  "name": "found-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOUND campus lost and found application",
+  "scripts": {
+    "start": "npm --prefix frontend start",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test",
+    "lint": "npm --prefix frontend exec eslint src",
+    "install:frontend": "npm --prefix frontend install"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
